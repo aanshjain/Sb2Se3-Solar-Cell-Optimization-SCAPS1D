@@ -1,0 +1,9 @@
+.DS_Store
+.venv/
+tmp/
+tmp_chrome/
+__pycache__/
+*.py[cod]
+
+test.pdf
+test.ps

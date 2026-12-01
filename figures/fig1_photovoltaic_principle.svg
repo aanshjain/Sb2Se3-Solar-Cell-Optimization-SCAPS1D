@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="gradP" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffcccc" />
+      <stop offset="100%" stop-color="#ffe6e6" />
+    </linearGradient>
+    <linearGradient id="gradN" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e6f2ff" />
+      <stop offset="100%" stop-color="#cce6ff" />
+    </linearGradient>
+    <linearGradient id="gradDep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff2cc" />
+      <stop offset="100%" stop-color="#ffe599" />
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#333" />
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#cc0000" />
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0066cc" />
+    </marker>
+  </defs>
+
+  <rect width="800" height="450" fill="#ffffff" />
+  
+  <!-- Semiconductor Slab -->
+  <rect x="100" y="120" width="220" height="200" fill="url(#gradP)" stroke="#cc3333" stroke-width="2" />
+  <rect x="320" y="120" width="160" height="200" fill="url(#gradDep)" stroke="#e6b800" stroke-width="2" />
+  <rect x="480" y="120" width="220" height="200" fill="url(#gradN)" stroke="#0066cc" stroke-width="2" />
+
+  <!-- Contacts -->
+  <rect x="70" y="120" width="30" height="200" fill="#7f7f7f" stroke="#333" stroke-width="1.5" />
+  <rect x="700" y="120" width="30" height="200" fill="#a6a6a6" stroke="#333" stroke-width="1.5" />
+
+  <!-- Labels for regions -->
+  <text x="180" y="155" font-family="Times New Roman, serif" font-size="20" font-weight="bold" fill="#990000" text-anchor="middle">p-type Absorber</text>
+  <text x="180" y="180" font-family="Times New Roman, serif" font-size="14" fill="#660000" text-anchor="middle">(Majority Carriers: Holes h⁺)</text>
+
+  <text x="400" y="145" font-family="Times New Roman, serif" font-size="18" font-weight="bold" fill="#b38600" text-anchor="middle">Depletion</text>
+  <text x="400" y="168" font-family="Times New Roman, serif" font-size="18" font-weight="bold" fill="#b38600" text-anchor="middle">Region (W)</text>
+
+  <text x="590" y="155" font-family="Times New Roman, serif" font-size="20" font-weight="bold" fill="#004080" text-anchor="middle">n-type Emitter/Buffer</text>
+  <text x="590" y="180" font-family="Times New Roman, serif" font-size="14" fill="#002b55" text-anchor="middle">(Majority Carriers: Electrons e⁻)</text>
+
+  <!-- Built-in Electric Field -->
+  <line x1="450" y1="210" x2="350" y2="210" stroke="#333333" stroke-width="3" marker-end="url(#arrow)" />
+  <text x="400" y="200" font-family="Times New Roman, serif" font-size="15" font-weight="bold" fill="#333" text-anchor="middle">Built-in Field (E_bi)</text>
+
+  <!-- Incident Photons -->
+  <g stroke="#ff9900" stroke-width="2.5" fill="none">
+    <path d="M 360 30 Q 370 45 360 60 T 360 90" marker-end="url(#arrow)" />
+    <path d="M 400 20 Q 410 35 400 50 T 400 85" marker-end="url(#arrow)" />
+    <path d="M 440 30 Q 450 45 440 60 T 440 90" marker-end="url(#arrow)" />
+  </g>
+  <text x="400" y="15" font-family="Times New Roman, serif" font-size="16" font-weight="bold" fill="#cc6600" text-anchor="middle">Incident Solar Radiation (hν ≥ Eg)</text>
+
+  <!-- Carrier Generation and Separation -->
+  <circle cx="400" cy="255" r="9" fill="#0066cc" />
+  <text x="400" y="260" font-family="sans-serif" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">e⁻</text>
+
+  <circle cx="400" cy="285" r="9" fill="#cc0000" />
+  <text x="400" y="290" font-family="sans-serif" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">h⁺</text>
+
+  <!-- Separation arrows -->
+  <path d="M 415 255 L 485 255" stroke="#0066cc" stroke-width="3" marker-end="url(#arrowBlue)" />
+  <text x="510" y="250" font-family="Times New Roman, serif" font-size="13" fill="#0066cc">Electron drift</text>
+
+  <path d="M 385 285 L 315 285" stroke="#cc0000" stroke-width="3" marker-end="url(#arrowRed)" />
+  <text x="260" y="280" font-family="Times New Roman, serif" font-size="13" fill="#cc0000">Hole drift</text>
+
+  <!-- External Circuit -->
+  <path d="M 85 120 L 85 70 L 250 70" stroke="#333" stroke-width="2.5" fill="none" />
+  <path d="M 715 120 L 715 70 L 550 70" stroke="#333" stroke-width="2.5" fill="none" />
+  
+  <!-- Load Resistor -->
+  <rect x="250" y="55" width="60" height="30" fill="#ffffff" stroke="#333" stroke-width="2" />
+  <text x="280" y="75" font-family="Times New Roman, serif" font-size="14" font-weight="bold" fill="#333" text-anchor="middle">Load (RL)</text>
+  <line x1="310" y1="70" x2="550" y2="70" stroke="#333" stroke-width="2.5" />
+
+  <!-- External Current Direction -->
+  <line x1="220" y1="58" x2="160" y2="58" stroke="#cc0000" stroke-width="2" marker-end="url(#arrowRed)" />
+  <text x="190" y="50" font-family="Times New Roman, serif" font-size="13" fill="#cc0000" text-anchor="middle">Current I</text>
+
+  <line x1="580" y1="85" x2="640" y2="85" stroke="#0066cc" stroke-width="2" marker-end="url(#arrowBlue)" />
+  <text x="610" y="102" font-family="Times New Roman, serif" font-size="13" fill="#0066cc" text-anchor="middle">Electron flow</text>
+
+  <!-- Anode / Cathode -->
+  <text x="85" y="345" font-family="Times New Roman, serif" font-size="14" font-weight="bold" fill="#333" text-anchor="middle">Back Contact</text>
+  <text x="85" y="365" font-family="Times New Roman, serif" font-size="13" fill="#666" text-anchor="middle">(Anode, +)</text>
+
+  <text x="715" y="345" font-family="Times New Roman, serif" font-size="14" font-weight="bold" fill="#333" text-anchor="middle">Front Contact</text>
+  <text x="715" y="365" font-family="Times New Roman, serif" font-size="13" fill="#666" text-anchor="middle">(Cathode, -)</text>
+
+  <text x="400" y="420" font-family="Times New Roman, serif" font-size="15" font-style="italic" fill="#444" text-anchor="middle">
+    Figure 3.1: Fundamental operating mechanism of a p-n heterojunction solar cell under illumination.
+  </text>
+</svg>

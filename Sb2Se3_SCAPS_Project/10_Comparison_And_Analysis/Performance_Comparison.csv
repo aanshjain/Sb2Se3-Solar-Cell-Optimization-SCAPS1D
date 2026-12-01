@@ -1,0 +1,30 @@
+Experiment,Parameter Changed,Parameter Value,Voc (V),Jsc (mA/cm2),Fill Factor (%),PCE (%),Temperature (K),Simulation Status,Source Definition File
+Exp 1 (Baseline),Standard baseline,"d_Cu2O=0.06um, d_Sb2Se3=1.5um",[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,READY FOR EXECUTION,Baseline_Device.def
+Exp 2 (Cu2O),Cu2O thickness,0.01 μm,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Cu2O_0.01um.def
+Exp 2 (Cu2O),Cu2O thickness,0.02 μm,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Cu2O_0.02um.def
+Exp 2 (Cu2O),Cu2O thickness,0.04 μm,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Cu2O_0.04um.def
+Exp 2 (Cu2O),Cu2O thickness,0.06 μm (Opt),[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Cu2O_0.06um.def
+Exp 2 (Cu2O),Cu2O thickness,0.08 μm,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Cu2O_0.08um.def
+Exp 2 (Cu2O),Cu2O thickness,0.10 μm,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Cu2O_0.10um.def
+Exp 2 (Cu2O),Cu2O thickness,0.12 μm,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Cu2O_0.12um.def
+Exp 3 (Absorber),Sb2Se3 thickness,0.40 μm,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Sb2Se3_0.40um.def
+Exp 3 (Absorber),Sb2Se3 thickness,0.60 μm,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Sb2Se3_0.60um.def
+Exp 3 (Absorber),Sb2Se3 thickness,0.80 μm,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Sb2Se3_0.80um.def
+Exp 3 (Absorber),Sb2Se3 thickness,1.00 μm,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Sb2Se3_1.00um.def
+Exp 3 (Absorber),Sb2Se3 thickness,1.50 μm (Opt),[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Sb2Se3_1.50um.def
+Exp 3 (Absorber),Sb2Se3 thickness,2.00 μm,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Sb2Se3_2.00um.def
+Exp 3 (Absorber),Sb2Se3 thickness,2.50 μm,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Sb2Se3_2.50um.def
+Exp 3 (Absorber),Sb2Se3 thickness,3.00 μm,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Sb2Se3_3.00um.def
+Exp 4 (Defects),Sb2Se3 Nt,1.0E+12 cm^-3,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Defect_1e12.def
+Exp 4 (Defects),Sb2Se3 Nt,1.0E+13 cm^-3,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Defect_1e13.def
+Exp 4 (Defects),Sb2Se3 Nt,1.0E+14 cm^-3 (Base),[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Defect_1e14.def
+Exp 4 (Defects),Sb2Se3 Nt,1.0E+15 cm^-3,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Defect_1e15.def
+Exp 4 (Defects),Sb2Se3 Nt,1.0E+16 cm^-3,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Defect_1e16.def
+Exp 4 (Defects),Sb2Se3 Nt,1.0E+17 cm^-3,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Defect_1e17.def
+Exp 5 (Temp),Operating Temp,300 K (Base),[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Temp_300K.def
+Exp 5 (Temp),Operating Temp,320 K,[Pending Run],[Pending Run],[Pending Run],[Pending Run],320.0,QUEUED,Temp_320K.def
+Exp 5 (Temp),Operating Temp,340 K,[Pending Run],[Pending Run],[Pending Run],[Pending Run],340.0,QUEUED,Temp_340K.def
+Exp 5 (Temp),Operating Temp,360 K,[Pending Run],[Pending Run],[Pending Run],[Pending Run],360.0,QUEUED,Temp_360K.def
+Exp 5 (Temp),Operating Temp,380 K,[Pending Run],[Pending Run],[Pending Run],[Pending Run],380.0,QUEUED,Temp_380K.def
+Exp 5 (Temp),Operating Temp,400 K,[Pending Run],[Pending Run],[Pending Run],[Pending Run],400.0,QUEUED,Temp_400K.def
+Exp 7 (Final),Multi-param optimized,All best tested parameters,[Pending Run],[Pending Run],[Pending Run],[Pending Run],300.0,QUEUED,Final_Device.def

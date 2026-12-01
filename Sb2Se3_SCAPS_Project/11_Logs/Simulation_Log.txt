@@ -1,0 +1,4 @@
+[2026-11-24T20:59:14.371699] Simulation suite initialized.
+[2026-11-24T20:59:14.371699] Baseline configuration: Mo / Cu2O(0.06um) / Sb2Se3(1.5um) / CdS(0.07um) / i-ZnO(0.05um) / ITO(0.3um) / Al.
+[2026-11-24T20:59:14.371699] Total planned simulation runs: 28 individual operating points.
+[2026-11-24T20:59:14.371699] Status: Awaiting SCAPS-1D execution in Windows environment (native/Parallels).

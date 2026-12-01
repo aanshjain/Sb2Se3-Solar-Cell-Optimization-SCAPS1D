@@ -1,0 +1,39 @@
+==================================================
+PROJECT INFORMATION AND METADATA
+==================================================
+
+PROJECT TITLE:
+Numerical Investigation and Performance Optimization of Sb2Se3-Based Thin-Film Solar Cells Using SCAPS-1D
+
+UNIVERSITY:
+Jaypee University of Information Technology (JUIT)
+Waknaghat, Solan, Himachal Pradesh – 173234, India
+
+DEPARTMENT:
+Department of Physics and Materials Science
+
+COURSE / SUBJECT:
+Physics of Functional Materials and Devices
+
+ACADEMIC YEAR:
+2026–2027
+
+SUPERVISOR:
+Dr. Sanjiv Kumar Tiwari
+Department of Physics and Material Sciences, JUIT Solan
+
+STUDENT PROJECT TEAM:
+1. Aansh Jain
+   University Roll Number: 241030210
+2. Priyansh Jain
+   University Roll Number: 241030407
+3. Divyansh Sharma
+   University Roll Number: 241030431
+
+TARGET SOLAR CELL ARCHITECTURE:
+Mo (Back Metal) / Cu2O (HTL) / Sb2Se3 (Absorber) / CdS (Buffer) / i-ZnO (Intermediate) / ITO (Front TCO) / Al (Front Grid)
+
+PRIMARY REFERENCE LITERATURE:
+1. Chung-Kuan Lai and Yi-Cheng Lin (2024), "Numerical Investigation and Device Architecture Optimization of Sb2Se3 Thin-Film Solar Cells Using SCAPS-1D", Materials, 17(24), 6203. DOI: 10.3390/ma17246203.
+2. Arindam Basak and Udai P. Singh (2021), "Numerical modelling and analysis of earth abundant Sb2S3 and Sb2Se3 based solar cells using SCAPS-1D", Solar Energy Materials and Solar Cells, 230, 111184. DOI: 10.1016/j.solmat.2021.111184.
+3. Salaheddine Moujoud, B. Hartiti, S. Touhtouh, F. Belhora, A. Hajjaji (2024), "Optimizing Sb2Se3 thin-film solar cells: A comprehensive simulation study of multiple influential factors", Optik, 303, 171723. DOI: 10.1016/j.ijleo.2024.171723.

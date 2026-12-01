@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 480" width="100%" height="100%">
+  <rect width="850" height="480" fill="#ffffff" />
+  
+  <text x="425" y="35" font-family="Times New Roman, serif" font-size="22" font-weight="bold" fill="#0f172a" text-anchor="middle">
+    Proposed Heterojunction Solar Cell Device Architecture
+  </text>
+  <text x="425" y="60" font-family="Times New Roman, serif" font-size="16" fill="#475569" text-anchor="middle">
+    Mo / Cu₂O (HTL) / Sb₂Se₃ (Absorber) / CdS (Buffer) / i-ZnO / ITO / Al
+  </text>
+
+  <!-- Incoming Light from Front (Right/Top) -->
+  <g transform="translate(680, 80)">
+    <g stroke="#f59e0b" stroke-width="2.5" fill="none">
+      <path d="M 0 0 L 0 50" marker-end="url(#arrow)" />
+      <path d="M 30 -10 L 30 50" marker-end="url(#arrow)" />
+      <path d="M 60 0 L 60 50" marker-end="url(#arrow)" />
+    </g>
+    <text x="30" y="-20" font-family="Times New Roman, serif" font-size="14" font-weight="bold" fill="#d97706" text-anchor="middle">
+      Sunlight (AM1.5G, 100 mW/cm²)
+    </text>
+  </g>
+
+  <!-- Front Grid Contact: Al -->
+  <rect x="520" y="140" width="60" height="20" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+  <rect x="680" y="140" width="60" height="20" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+  <text x="630" y="132" font-family="Times New Roman, serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle">Al Front Metal Grid</text>
+
+  <!-- Device Layers Stack -->
+  <!-- Layer 6: ITO Front TCO -->
+  <rect x="150" y="160" width="600" height="35" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5" />
+  <text x="450" y="182" font-family="Times New Roman, serif" font-size="14" font-weight="bold" fill="#0369a1" text-anchor="middle">
+    ITO (Transparent Conducting Oxide) — 300 nm (0.30 µm), Eg = 3.60 eV, Nd = 1×10²⁰ cm⁻³
+  </text>
+
+  <!-- Layer 5: i-ZnO Window Buffer -->
+  <rect x="150" y="195" width="600" height="25" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.5" />
+  <text x="450" y="212" font-family="Times New Roman, serif" font-size="13" font-weight="bold" fill="#854d0e" text-anchor="middle">
+    i-ZnO (Intermediate High-Resistivity Layer) — 50 nm (0.05 µm), Eg = 3.30 eV
+  </text>
+
+  <!-- Layer 4: CdS Buffer Layer -->
+  <rect x="150" y="220" width="600" height="30" fill="#fef08a" stroke="#eab308" stroke-width="1.5" />
+  <text x="450" y="240" font-family="Times New Roman, serif" font-size="13" font-weight="bold" fill="#a16207" text-anchor="middle">
+    n-CdS (Buffer Layer) — 70 nm (0.07 µm), Eg = 2.40 eV, Nd = 1×10¹⁷ cm⁻³
+  </text>
+
+  <!-- Layer 3: Main Absorber Sb2Se3 -->
+  <rect x="150" y="250" width="600" height="110" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+  <text x="450" y="295" font-family="Times New Roman, serif" font-size="16" font-weight="bold" fill="#1e40af" text-anchor="middle">
+    p-Sb₂Se₃ (Main Light Absorber Layer)
+  </text>
+  <text x="450" y="320" font-family="Times New Roman, serif" font-size="14" fill="#1e3a8a" text-anchor="middle">
+    Thickness: 1.50 µm (optimized range: 0.4–3.0 µm) | Eg = 1.20 eV | Na = 1×10¹⁶ cm⁻³
+  </text>
+
+  <!-- Layer 2: Cu2O HTL -->
+  <rect x="150" y="360" width="600" height="30" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5" />
+  <text x="450" y="380" font-family="Times New Roman, serif" font-size="13" font-weight="bold" fill="#9a3412" text-anchor="middle">
+    p⁺-Cu₂O (Hole Transport Layer / BSF) — 60 nm (0.06 µm), Eg = 2.17 eV, Na = 1×10¹⁹ cm⁻³
+  </text>
+
+  <!-- Layer 1: Mo Back Contact -->
+  <rect x="150" y="390" width="600" height="40" fill="#94a3b8" stroke="#475569" stroke-width="2" />
+  <text x="450" y="415" font-family="Times New Roman, serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">
+    Molybdenum (Mo) Back Electrode — Work Function Φm = 4.90 eV
+  </text>
+
+  <!-- Glass Substrate indication -->
+  <text x="450" y="445" font-family="Times New Roman, serif" font-size="12" font-style="italic" fill="#64748b" text-anchor="middle">
+    Soda-Lime Glass Substrate (SLG) Base
+  </text>
+
+  <!-- Side Annotations -->
+  <g transform="translate(60, 260)">
+    <line x1="60" y1="130" x2="60" y2="-90" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="45" y="20" font-family="Times New Roman, serif" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle" transform="rotate(-90 45,20)">
+      Carrier Extraction Stack
+    </text>
+  </g>
+
+  <text x="425" y="470" font-family="Times New Roman, serif" font-size="15" font-style="italic" fill="#444" text-anchor="middle">
+    Figure 4.1: Cross-sectional schematic diagram of the simulated substrate-configured Sb₂Se₃ solar cell.
+  </text>
+</svg>

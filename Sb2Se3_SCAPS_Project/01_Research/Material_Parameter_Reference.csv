@@ -1,0 +1,51 @@
+Material,SCAPS parameter,Value,Unit,Source table,Reference,Notes,Verification status
+Sb2Se3,Thickness (W),1.500,μm,Table 1,Lai & Lin (2024),Swept 0.40 to 3.00 μm in thickness optimization,VERIFIED
+Sb2Se3,Bandgap (Eg),1.200,eV,Table 1,Lai & Lin (2024),Direct optical bandgap; closely matches SQ peak,VERIFIED
+Sb2Se3,Electron affinity (chi),4.300,eV,Table 1,Lai & Lin (2024),Forms +0.10 eV spike with CdS (chi=4.2 eV),VERIFIED
+Sb2Se3,Dielectric permittivity (eps),15.000,-,Table 1,Lai & Lin (2024),Relative static permittivity,VERIFIED
+Sb2Se3,CB effective density of states (Nc),4.200E+18,cm^-3,Table 1,Lai & Lin (2024),Standard effective mass density of states,VERIFIED
+Sb2Se3,VB effective density of states (Nv),1.000E+19,cm^-3,Table 1,Lai & Lin (2024),Standard effective mass density of states,VERIFIED
+Sb2Se3,"Electron thermal velocity (vth,n)",1.000E+07,cm/s,Table 1,Lai & Lin (2024),Standard thermal velocity at 300 K,VERIFIED
+Sb2Se3,"Hole thermal velocity (vth,p)",1.000E+07,cm/s,Table 1,Lai & Lin (2024),Standard thermal velocity at 300 K,VERIFIED
+Sb2Se3,Electron mobility (mu_n),20.000,cm^2/V.s,Table 1,Lai & Lin (2024),Along c-axis oriented ribbons,VERIFIED
+Sb2Se3,Hole mobility (mu_p),10.000,cm^2/V.s,Table 1,Lai & Lin (2024),Hole transport mobility,VERIFIED
+Sb2Se3,Shallow uniform acceptor density (NA),1.000E+16,cm^-3,Table 1,Lai & Lin (2024),Intrinsic p-type conductivity from Sb vacancies,VERIFIED
+Sb2Se3,Shallow uniform donor density (ND),0.000,cm^-3,Table 1,Lai & Lin (2024),Uncompensated p-type absorber,VERIFIED
+Sb2Se3,Bulk defect density (Nt),1.000E+14,cm^-3,Table 1,Lai & Lin (2024),Mid-gap neutral single trap (0.60 eV above Ev),VERIFIED
+Sb2Se3,"Defect capture cross-section (sigma_n,p)",1.000E-15,cm^2,Table 1,Lai & Lin (2024),Neutral capture cross-section,VERIFIED
+Cu2O,Thickness (W),0.060,μm,Table 3,Lai & Lin (2024),Optimized HTL thickness; swept 0.01 to 0.12 μm,VERIFIED
+Cu2O,Bandgap (Eg),2.170,eV,Table 3,Lai & Lin (2024),Direct bandgap,VERIFIED
+Cu2O,Electron affinity (chi),3.200,eV,Table 3,Lai & Lin (2024),"Yields Delta Ev = +0.13 eV, Delta Ec = 1.10 eV",VERIFIED
+Cu2O,Dielectric permittivity (eps),7.110,-,Table 3,Lai & Lin (2024),Relative permittivity,VERIFIED
+Cu2O,CB effective density of states (Nc),2.020E+17,cm^-3,Table 3,Lai & Lin (2024),CB DOS,VERIFIED
+Cu2O,VB effective density of states (Nv),1.100E+19,cm^-3,Table 3,Lai & Lin (2024),VB DOS,VERIFIED
+Cu2O,Electron mobility (mu_n),200.000,cm^2/V.s,Table 3,Lai & Lin (2024),Carrier mobility,VERIFIED
+Cu2O,Hole mobility (mu_p),80.000,cm^2/V.s,Table 3,Lai & Lin (2024),High hole mobility aids extraction,VERIFIED
+Cu2O,Shallow uniform acceptor density (NA),1.000E+19,cm^-3,Table 3,Lai & Lin (2024),Heavy p+ doping forms back-surface field,VERIFIED
+Cu2O,Bulk defect density (Nt),1.000E+15,cm^-3,Table 3,Lai & Lin (2024),Midgap trap (1.08 eV above Ev),VERIFIED
+CdS,Thickness (W),0.070,μm,Table 1,Lai & Lin (2024),Thin buffer minimizes blue absorption,VERIFIED
+CdS,Bandgap (Eg),2.400,eV,Table 1,Lai & Lin (2024),Wide-gap buffer layer,VERIFIED
+CdS,Electron affinity (chi),4.200,eV,Table 1,Lai & Lin (2024),Matches chi=4.3 eV of Sb2Se3 (+0.10 eV spike),VERIFIED
+CdS,Dielectric permittivity (eps),10.000,-,Table 1,Lai & Lin (2024),Relative permittivity,VERIFIED
+CdS,CB effective density of states (Nc),2.200E+18,cm^-3,Table 1,Lai & Lin (2024),Standard value,VERIFIED
+CdS,VB effective density of states (Nv),1.800E+19,cm^-3,Table 1,Lai & Lin (2024),Standard value,VERIFIED
+CdS,Electron mobility (mu_n),100.000,cm^2/V.s,Table 1,Lai & Lin (2024),Electron mobility,VERIFIED
+CdS,Hole mobility (mu_p),25.000,cm^2/V.s,Table 1,Lai & Lin (2024),Hole mobility,VERIFIED
+CdS,Shallow uniform donor density (ND),1.000E+17,cm^-3,Table 1,Lai & Lin (2024),n-type doping,VERIFIED
+i-ZnO,Thickness (W),0.050,μm,Table 1,Lai & Lin (2024),Prevents pinhole shunt leakage through CdS,VERIFIED
+i-ZnO,Bandgap (Eg),3.300,eV,Table 1,Lai & Lin (2024),Wide-bandgap window buffer,VERIFIED
+i-ZnO,Electron affinity (chi),4.500,eV,Table 1,Lai & Lin (2024),Band alignment,VERIFIED
+i-ZnO,Dielectric permittivity (eps),9.000,-,Table 1,Lai & Lin (2024),Relative permittivity,VERIFIED
+i-ZnO,CB effective density of states (Nc),2.200E+18,cm^-3,Table 1,Lai & Lin (2024),Standard value,VERIFIED
+i-ZnO,VB effective density of states (Nv),1.800E+19,cm^-3,Table 1,Lai & Lin (2024),Standard value,VERIFIED
+i-ZnO,Shallow uniform donor density (ND),1.000E+18,cm^-3,Table 1,Lai & Lin (2024),Unintentionally doped high resistivity n-layer,VERIFIED
+ITO,Thickness (W),0.300,μm,Table 1,Lai & Lin (2024),Front transparent conducting oxide,VERIFIED
+ITO,Bandgap (Eg),3.600,eV,Table 1,Lai & Lin (2024),Transparent in visible spectrum,VERIFIED
+ITO,Electron affinity (chi),4.000,eV,Table 1,Lai & Lin (2024),Electron collection,VERIFIED
+ITO,Dielectric permittivity (eps),9.000,-,Table 1,Lai & Lin (2024),Relative permittivity,VERIFIED
+ITO,Shallow uniform donor density (ND),1.000E+20,cm^-3,Table 1,Lai & Lin (2024),Degenerately doped for high electrical conductivity,VERIFIED
+Mo,Work function (Phi_m),4.900,eV,Table 4,Lai & Lin (2024),Metallic back contact,VERIFIED
+Mo,"Surface recombination velocity (Sn, Sp)",1.000E+07,cm/s,Table 4,Lai & Lin (2024),Thermal metallic surface recombination,VERIFIED
+Al,Work function (Phi_m),4.280,eV,Table 4,Lai & Lin (2024),Metallic front grid electrode,VERIFIED
+Al,Surface recombination velocity (Sn),1.000E+07,cm/s,Table 4,Lai & Lin (2024),Majority electron extraction,VERIFIED
+Al,Surface recombination velocity (Sp),1.000E+05,cm/s,Table 4,Lai & Lin (2024),Minority hole recombination velocity,VERIFIED

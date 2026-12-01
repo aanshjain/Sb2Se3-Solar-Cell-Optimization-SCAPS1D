@@ -1,0 +1,29 @@
+==================================================
+ENVIRONMENT & SCAPS-1D COMPATIBILITY REPORT
+==================================================
+Date: 2026-11-24
+Host Hardware: Apple Silicon ARM64 (Lucifers-MacBook-Air.local)
+Host OS: macOS 27.0.1 (Darwin Kernel Version 27.0.0, arm64)
+Installed System Memory (RAM): 8.00 GB (8,589,934,592 bytes)
+Available Disk Storage: ~176 GB
+
+SCAPS-1D SOFTWARE STATUS:
+- SCAPS-1D Binary Type: 32-bit Windows Native Application (developed in National Instruments LabVIEW / C for Win32/x86).
+- SCAPS-1D Host Availability: Not installed natively on macOS. Native macOS execution is not supported by the software developer (University of Gent).
+- Emulation / Compatibility Layers on Host:
+  * /Applications/Parallels Desktop.app: Installed (supports Windows 11 on ARM with x86 emulation).
+  * /Applications/CrossOver.app: Installed (Wine-based Windows translation layer).
+- Windows PC Availability:
+  * In the reference report (CZTS simulation), student team member Anant Srivastava executed SCAPS 3.3.12 directly on a Windows environment (Path: c:\Users\anant\Desktop\Physics For FMD\...).
+  * Similarly, the team can run SCAPS-1D natively on their Windows PC or inside Parallels Desktop on this Mac.
+
+AUTOMATION & DESKTOP CONTROL ASSESSMENT:
+- macOS Terminal Tools: Python 3.14.2, AppleScript (osascript), textutil available.
+- SCAPS Automation:
+  * SCAPS-1D has a Windows GUI interface. On Windows or in Parallels/Wine, SCAPS-1D supports script execution via Action Panel Script files (.script) and batch files (.batch) without requiring manual click-by-click interaction for every single point.
+  * Direct GUI injection from sandboxed macOS terminal into external Windows/GUI apps is blocked by macOS sandbox policies.
+
+EXACT NEXT ACTION REQUIRED:
+1. Definition files (.def) and batch scripts prepared by this agent will be used in SCAPS-1D (version 3.3.11 or 3.3.12).
+2. The user or desktop operator launches SCAPS-1D on their Windows PC or inside Parallels/CrossOver, opens the prepared problem definition file 'Sb2Se3_Cu2O_Baseline.def', and runs the batch calculation.
+3. Genuine SCAPS screenshots generated from the run will be deposited into 'Sb2Se3_SCAPS_Project/02_Device_Setup/Screenshots' and '03_Baseline_Results/Screenshots'.

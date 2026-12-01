@@ -1,0 +1,120 @@
+// SCAPS DEFINITION FILE VERSION 3.3.12
+// Problem: Sb2Se3_Cu2O_Sim (d_Cu2O=0.06um, d_Sb2Se3=1.5um, Nt=1.0E+14, T=380.0K)
+// Architecture: Mo / Cu2O / Sb2Se3 / CdS / i-ZnO / ITO / Al
+
+[GENERAL]
+number of layers = 5
+temperature = 380.00
+series resistance = 0.000000
+shunt resistance = 1.000000E+30
+illumination = light
+spectrum = AM1_5G 1 sun.spe
+incident power = 1000.00
+voltage start = 0.0000
+voltage stop = 1.0000
+voltage step = 0.0200
+number of points = 51
+
+[LAYER 1]
+name = Cu2O
+thickness = 0.0600
+bandgap = 2.1700
+electron affinity = 3.2000
+dielectric permittivity = 7.1100
+CB effective DOS = 2.0200E+17
+VB effective DOS = 1.1000E+19
+electron thermal velocity = 1.0000E+07
+hole thermal velocity = 1.0000E+07
+electron mobility = 200.0000
+hole mobility = 80.0000
+shallow uniform donor density = 0.0000
+shallow uniform acceptor density = 1.0000E+19
+absorption model = sqrt(hv - Eg)
+defect 1 type = neutral single
+defect 1 energy = 1.0800
+defect 1 density = 1.0000E+15
+defect 1 capture cross-section electrons = 1.0000E-15
+defect 1 capture cross-section holes = 1.0000E-15
+
+[LAYER 2]
+name = Sb2Se3
+thickness = 1.5000
+bandgap = 1.2000
+electron affinity = 4.3000
+dielectric permittivity = 15.0000
+CB effective DOS = 4.2000E+18
+VB effective DOS = 1.0000E+19
+electron thermal velocity = 1.0000E+07
+hole thermal velocity = 1.0000E+07
+electron mobility = 20.0000
+hole mobility = 10.0000
+shallow uniform donor density = 0.0000
+shallow uniform acceptor density = 1.0000E+16
+absorption model = sqrt(hv - Eg)
+defect 1 type = neutral single
+defect 1 energy = 0.6000
+defect 1 density = 1.0000E+14
+defect 1 capture cross-section electrons = 1.0000E-15
+defect 1 capture cross-section holes = 1.0000E-15
+
+[LAYER 3]
+name = CdS
+thickness = 0.0700
+bandgap = 2.4000
+electron affinity = 4.2000
+dielectric permittivity = 10.0000
+CB effective DOS = 2.2000E+18
+VB effective DOS = 1.8000E+19
+electron thermal velocity = 1.0000E+07
+hole thermal velocity = 1.0000E+07
+electron mobility = 100.0000
+hole mobility = 25.0000
+shallow uniform donor density = 1.0000E+17
+shallow uniform acceptor density = 0.0000
+absorption model = sqrt(hv - Eg)
+
+[LAYER 4]
+name = i-ZnO
+thickness = 0.0500
+bandgap = 3.3000
+electron affinity = 4.5000
+dielectric permittivity = 9.0000
+CB effective DOS = 2.2000E+18
+VB effective DOS = 1.8000E+19
+electron thermal velocity = 1.0000E+07
+hole thermal velocity = 1.0000E+07
+electron mobility = 100.0000
+hole mobility = 25.0000
+shallow uniform donor density = 1.0000E+18
+shallow uniform acceptor density = 0.0000
+absorption model = sqrt(hv - Eg)
+
+[LAYER 5]
+name = ITO
+thickness = 0.3000
+bandgap = 3.6000
+electron affinity = 4.0000
+dielectric permittivity = 9.0000
+CB effective DOS = 2.2000E+18
+VB effective DOS = 1.8000E+19
+electron thermal velocity = 1.0000E+07
+hole thermal velocity = 1.0000E+07
+electron mobility = 20.0000
+hole mobility = 10.0000
+shallow uniform donor density = 1.0000E+20
+shallow uniform acceptor density = 0.0000
+absorption model = flat
+
+[BACK CONTACT]
+contact name = Mo (Left Contact)
+work function = 4.9000
+electron surface recombination velocity = 1.0000E+07
+hole surface recombination velocity = 1.0000E+07
+reflection = 1.0000
+
+[FRONT CONTACT]
+contact name = Al (Right Contact)
+work function = 4.2800
+electron surface recombination velocity = 1.0000E+07
+hole surface recombination velocity = 1.0000E+05
+reflection = 0.0000
